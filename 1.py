@@ -107,7 +107,6 @@ class HaarReconstructor:
     def reconstruct_direct(self):
         H = generate_haar_matrix(self.N_pixels)
         img_vec = H.T @ self.measurements
-        img_vec = img_vec / self.N_pixels
         return img_vec.reshape((self.size, self.size))
 
 class HReconstructor:
